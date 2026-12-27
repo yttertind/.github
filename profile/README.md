@@ -11,5 +11,5 @@ We make small tools for the web, in Norway. Each one does one job.
 
 ## Here on GitHub
 
-- **[html-email-templates](https://github.com/yttertind/html-email-templates)**: 24 free email templates. Each one opens in the viewer with one click, so you can change it before you take it.
+- **[html-email-templates](https://github.com/yttertind/html-email-templates)**: 40 free HTML emails. Each one opens in the viewer with one click, so you can change it before you take it.
 - **[html-viewer-cat](https://github.com/yttertind/html-viewer-cat)**: how to link to a page of your own, and the place to tell us that something is wrong.
